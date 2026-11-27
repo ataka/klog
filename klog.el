@@ -4,11 +4,12 @@
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "27.1"))
 ;; Keywords: tools, calendar
-;; URL: https://github.com/jotaen/klog
+;; URL: https://github.com/ataka/klog
 
 ;;; Commentary:
 
-;; A thin wrapper around the klog command line tool.
+;; A thin wrapper around the klog command line tool
+;; (https://github.com/jotaen/klog).
 ;;
 ;;   M-x klog-start   Start a new open time range (asks for a summary).
 ;;   M-x klog-switch  Close the open time range and start a new one.
